@@ -3,3 +3,7 @@ pandas==2.2.3
 numpy==2.4.6
 joblib==1.6.0
 pytest==9.2.0
+wandb==0.31.3
+fastapi==0.165.0
+uvicorn==0.55.0
+requests==2.34.2
