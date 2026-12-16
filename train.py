@@ -5,7 +5,6 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score, f1_score
 from sklearn.model_selection import train_test_split
 
-
 def load_data():
     df = pd.read_csv("data/ai4i2020.csv")
     rename_map = {
@@ -28,16 +27,14 @@ def load_data():
     y = df["Machine failure"]
     return train_test_split(X, y, test_size=0.2, stratify=y, random_state=42)
 
-
 def train_model(X_train, y_train):
     model = RandomForestClassifier(
-        n_estimators=300,
-        max_depth=None,
+        n_estimators=50,
+        max_depth=10,
         random_state=42,
     )
     model.fit(X_train, y_train)
     return model
-
 
 if __name__ == "__main__":
     X_train, X_test, y_train, y_test = load_data()
